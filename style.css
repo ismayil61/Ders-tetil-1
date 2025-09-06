@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: 0.7s;
+}
+body{
+    background-color: aquamarine;
+}
+header, nav,#nav{
+    width: 100vw;
+    background-color: rgba(2, 15, 32, 0.952);
+    color: lightskyblue;
+}
+#nav{
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+    padding: 10px;
+    font-size: 30px;
+}
+li:hover{
+    cursor: pointer;
+    background-color: red;
+}
+#drop-li{
+    position: relative;
+}
+#drop{
+    position: absolute;
+    padding: 30px;
+    width: 15vw;
+    background-color: white ;
+    left: 50px;
+    list-style-type: none;
+}
+#drop li{
+    margin-top: 10px;
+}
+#drop{
+    display: none;
+}
+#drop-li:hover #drop{
+    display: block;
+}
+#drop li:hover{
+    color: black;
+}
+h1{
+    text-align: center;
+    font-size: 40px;
+}
+p{
+    font-size: 30px;
+}
+div{
+    
+}
